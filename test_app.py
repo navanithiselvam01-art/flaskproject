@@ -17,7 +17,7 @@ def test_home(client):
 def test_hello(client):
     response = client.get("/hello/John")
     assert response.status_code == 200
-    assert response.data.decode() == "Hello John"
+    assert response.data.decode() == "Hello, John!"
 
 
 def test_add(client):
